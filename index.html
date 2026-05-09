@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Anthony Ekpeziba | Data Operations & Administrative Analyst</title>
+  <!-- Tailwind CSS + Font Awesome -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Dark mode plugin for Tailwind -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .card-hover { transition: all 0.2s ease; }
+    .card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 25px -12px rgba(0,0,0,0.1); }
+    .skill-tag { transition: all 0.15s ease; }
+    .skill-tag:hover { background-color: #1e3a8a; color: white; transform: scale(1.02); }
+    .filter-btn.active { background-color: #1e3a8a; color: white; border-color: #1e3a8a; }
+    .project-card { transition: all 0.3s ease; }
+    .project-card.hide { display: none; }
+  </style>
+</head>
+<body class="bg-gray-200 dark:bg-gray-900 text-gray-800 dark:text-gray-200 font-sans antialiases transition-colors duration-300">
+
+  <!-- Header / Navigation -->
+  <header class="bg-white dark:bg-gray-800 shadow-sm sticky top-0 z-50 border-b border-gray-200 dark:border-gray-700 transition-colors duration-300">
+    <div class="container mx-auto px-6 py-4 flex flex-wrap justify-between items-center">
+      <a href="#" class="text-2xl font-bold text-blue-900 dark:text-blue-400 tracking-tight">Anthony Ekpeziba</a>
+      <div class="flex items-center space-x-4">
+        <nav class="space-x-6 text-gray-600 dark:text-gray-300 font-medium">
+          <a href="#about" class="hover:text-blue-700 dark:hover:text-blue-400">About</a>
+          <a href="#experience" class="hover:text-blue-700 dark:hover:text-blue-400">Experience</a>
+          <a href="#projects" class="hover:text-blue-700 dark:hover:text-blue-400">Projects</a>
+          <a href="#skills" class="hover:text-blue-700 dark:hover:text-blue-400">Skills</a>
+          <a href="#contact" class="hover:text-blue-700 dark:hover:text-blue-400">Contact</a>
+        </nav>
+        <!-- Dark Mode Toggle Button -->
+        <button id="darkModeToggle" class="p-2 rounded-full bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-600 transition">
+          <i id="darkModeIcon" class="fas fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-6 py-10 max-w-6xl">
+    
+    <!-- Hero + Profile Section -->
+    <section id="about" class="flex flex-col md:flex-row gap-8 items-center bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-700 mb-12 transition-colors duration-300">
+      <!-- Profile Image: replace profile.jpg with your actual image file -->
+      <div class="w-40 h-40 md:w-48 md:h-48 rounded-full overflow-hidden bg-gray-200 dark:bg-gray-700 border-4 border-white dark:border-gray-800 shadow-lg flex-shrink-0">
+        <img src="profile.png" alt="Anthony Ekpeziba" class="w-full h-full object-cover">
+      </div>
+      <div class="flex-1 text-center md:text-left">
+        <h1 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white">Anthony Tamarauseri Ekpeziba</h1>
+        <p class="text-lg text-blue-700 dark:text-blue-400 mt-1 font-medium">Data Operations & Administrative Analyst</p>
+        <div class="flex flex-wrap justify-center md:justify-start gap-4 mt-3 text-gray-600 dark:text-gray-400 text-sm">
+          <span><i class="fas fa-map-marker-alt mr-1 text-blue-600 dark:text-blue-400"></i> Lagos, Nigeria</span>
+          <span><i class="fas fa-phone-alt mr-1 text-blue-600 dark:text-blue-400"></i> +234 808 868 0791</span>
+          <span><i class="fas fa-envelope mr-1 text-blue-600 dark:text-blue-400"></i> anthonyekpeziba906@email.com</span>
+        </div>
+        <div class="flex flex-wrap justify-center md:justify-start gap-4 mt-3">
+          <a href="#" class="text-blue-700 dark:text-blue-400 hover:text-blue-900 dark:hover:text-blue-300"><i class="fab fa-linkedin mr-1"></i> LinkedIn</a>
+          <a href="#" class="text-blue-700 dark:text-blue-400 hover:text-blue-900 dark:hover:text-blue-300"><i class="fab fa-github mr-1"></i> GitHub</a>
+          <span class="text-gray-500 dark:text-gray-400"><i class="fas fa-briefcase mr-1"></i> Remote (Nigeria, EMEA, US) | Hybrid | On-site</span>
+        </div>
+        <div class="mt-5 bg-gray-50 dark:bg-gray-700/50 p-4 rounded-xl border-l-4 border-blue-600 text-gray-700 dark:text-gray-300 text-sm leading-relaxed">
+          <p>Data Operations & Administrative Analyst with 5+ years of experience supporting business operations, sales coordination, reporting workflows, and AI/data projects in remote and hybrid environments. Skilled in administrative operations, data wrangling, documentation management, and cross-functional coordination between technical and business teams. Experienced with data annotation, operational reporting, AI workflow support, and process improvement initiatives.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Competencies quick grid -->
+    <div class="grid md:grid-cols-3 gap-6 mb-12">
+      <div class="bg-white dark:bg-gray-800 p-5 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 transition-colors duration-300">
+        <h3 class="font-bold text-blue-800 dark:text-blue-400 text-lg flex items-center"><i class="fas fa-building mr-2"></i> Administrative & Ops</h3>
+        <ul class="mt-2 text-sm text-gray-600 dark:text-gray-400 space-y-1 list-disc list-inside">
+          <li>Calendar & meeting coordination</li><li>Travel & expense reporting</li><li>Documentation management</li><li>Inventory & records</li><li>Process improvement</li>
+        </ul>
+      </div>
+      <div class="bg-white dark:bg-gray-800 p-5 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 transition-colors duration-300">
+        <h3 class="font-bold text-blue-800 dark:text-blue-400 text-lg flex items-center"><i class="fas fa-chart-line mr-2"></i> Data & Technical</h3>
+        <ul class="mt-2 text-sm text-gray-600 dark:text-gray-400 space-y-1 list-disc list-inside">
+          <li>Python (Pandas, NumPy), SQL</li><li>Excel, Power Query, Power BI</li><li>Git & GitHub</li><li>Jira & Confluence</li><li>Data quality & wrangling</li>
+        </ul>
+      </div>
+      <div class="bg-white dark:bg-gray-800 p-5 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 transition-colors duration-300">
+        <h3 class="font-bold text-blue-800 dark:text-blue-400 text-lg flex items-center"><i class="fas fa-robot mr-2"></i> AI & Data Operations</h3>
+        <ul class="mt-2 text-sm text-gray-600 dark:text-gray-400 space-y-1 list-disc list-inside">
+          <li>Data annotation (CVAT, Labelbox)</li><li>Prompt engineering (GPT, Claude)</li><li>MLflow, DVC support</li><li>SHAP, LIME explainability</li><li>AI transparency documentation</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Experience Section -->
+    <section id="experience" class="mb-12">
+      <h2 class="text-2xl font-bold border-l-4 border-blue-600 pl-4 mb-6 text-gray-900 dark:text-white">Professional Experience</h2>
+      <div class="space-y-6">
+        <div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 transition-colors duration-300">
+          <div class="flex flex-wrap justify-between items-start"><div><h3 class="text-xl font-semibold text-gray-900 dark:text-white">Administrative & Data Analyst</h3><p class="text-blue-700 dark:text-blue-400">Techie Solutions Ltd. | Lagos, Nigeria (Remote/Hybrid)</p></div><span class="text-sm text-gray-500 dark:text-gray-400">Jan 2022 – Present</span></div>
+          <ul class="mt-3 list-disc list-inside text-gray-700 dark:text-gray-300 space-y-1 text-sm">
+            <li>Manage executive calendars, meeting logistics, and travel for 20-person remote team across EMEA.</li>
+            <li>Data wrangling with Python/Pandas → reduced reporting turnaround by 40%.</li>
+            <li>Coordinated annotation workflows for 10k+ customer support queries.</li>
+            <li>Assist with AI workflow documentation, MLflow tracking, and DVC version coordination.</li>
+            <li>Support sales/ops dashboards using Power BI and Excel.</li>
+          </ul>
+        </div>
+        <div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 transition-colors duration-300">
+          <div class="flex flex-wrap justify-between"><div><h3 class="text-xl font-semibold text-gray-900 dark:text-white">Administrative Clerk & Sales Support</h3><p class="text-blue-700 dark:text-blue-400">Global Distributors Ltd. | On-site</p></div><span class="text-sm text-gray-500 dark:text-gray-400">Jun 2019 – Dec 2021</span></div>
+          <ul class="mt-3 list-disc list-inside text-gray-700 dark:text-gray-300 text-sm space-y-1">
+            <li>Processed POs, invoices, inventory for 50+ wholesale clients.</li><li>Weekly audits reduced stock discrepancies by 25%.</li><li>Prepared weekly sales reports and internal process documentation.</li>
+          </ul>
+        </div>
+        <div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 transition-colors duration-300">
+          <div class="flex flex-wrap justify-between"><div><h3 class="text-xl font-semibold text-gray-900 dark:text-white">Junior Data Annotator (Contract)</h3><p class="text-blue-700 dark:text-blue-400">Soro AI | Remote (EMEA)</p></div><span class="text-sm text-gray-500 dark:text-gray-400">Jan 2021 – Aug 2021</span></div>
+          <ul class="mt-3 list-disc list-inside text-gray-700 dark:text-gray-300 text-sm">
+            <li>Image annotation for perception models (bounding boxes, segmentation).</li><li>Prompt engineering evaluation tasks for LLM labeling workflows.</li><li>Improved labeling consistency by 15% via feedback on annotation rules.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects with Filterable Gallery -->
+    <section id="projects" class="mb-12">
+      <h2 class="text-2xl font-bold border-l-4 border-blue-600 pl-4 mb-6 text-gray-900 dark:text-white">Projects</h2>
+      
+      <!-- Filter Buttons -->
+      <div class="flex flex-wrap gap-3 mb-8">
+        <button class="filter-btn active px-4 py-2 rounded-full bg-blue-900 text-white border border-blue-900 hover:bg-blue-800 transition" data-filter="all">All Projects</button>
+        <button class="filter-btn px-4 py-2 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 border border-gray-300 dark:border-gray-600 hover:bg-gray-300 dark:hover:bg-gray-600 transition" data-filter="ai-ml">AI & ML</button>
+        <button class="filter-btn px-4 py-2 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 border border-gray-300 dark:border-gray-600 hover:bg-gray-300 dark:hover:bg-gray-600 transition" data-filter="data">Data Wrangling</button>
+        <button class="filter-btn px-4 py-2 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 border border-gray-300 dark:border-gray-600 hover:bg-gray-300 dark:hover:bg-gray-600 transition" data-filter="automation">Automation</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="grid md:grid-cols-3 gap-6" id="projectsGrid">
+        <!-- Project 1 -->
+        <div class="project-card bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-700 card-hover transition-colors duration-300" data-category="automation">
+          <img src="project1.jpg" alt="Prompt Engineering" class="h-40 w-full object-cover bg-gray-200 dark:bg-gray-700" onerror="this.src='https://placehold.co/600x400?text=Prompt+Engineering'">
+          <div class="p-5"><h3 class="font-bold text-xl text-gray-900 dark:text-white">Prompt Engineering for Sales Automation</h3><p class="text-gray-600 dark:text-gray-400 text-sm mt-1">Few-shot prompting workflows for product descriptions → reduced manual copywriting time by ~50% for retail client.</p><div class="mt-3"><span class="text-xs bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 px-2 py-1 rounded">#Automation</span><span class="text-xs bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 px-2 py-1 rounded ml-2">#PromptEng</span></div></div>
+        </div>
+        <!-- Project 2 -->
+        <div class="project-card bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-700 card-hover transition-colors duration-300" data-category="ai-ml">
+          <img src="project2.jpg" alt="Explainability Dashboard" class="h-40 w-full object-cover bg-gray-200 dark:bg-gray-700" onerror="this.src='https://placehold.co/600x400?text=AI+Explainability'">
+          <div class="p-5"><h3 class="font-bold text-xl text-gray-900 dark:text-white">AI Explainability Dashboard</h3><p class="text-gray-600 dark:text-gray-400 text-sm mt-1">Streamlit + SHAP dashboard for loan approval model interpretation. Built for non-tech stakeholders.</p><div class="mt-3"><span class="text-xs bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 px-2 py-1 rounded">#XAI</span><span class="text-xs bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 px-2 py-1 rounded ml-2">#Streamlit</span></div></div>
+        </div>
+        <!-- Project 3 -->
+        <div class="project-card bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-700 card-hover transition-colors duration-300" data-category="data">
+          <img src="project3.jpg" alt="Data Wrangling" class="h-40 w-full object-cover bg-gray-200 dark:bg-gray-700" onerror="this.src='https://placehold.co/600x400?text=Data+Wrangling'">
+          <div class="p-5"><h3 class="font-bold text-xl text-gray-900 dark:text-white">Data Wrangling Case Study</h3><p class="text-gray-600 dark:text-gray-400 text-sm mt-1">Cleaned & merged CRM + survey data using Python/Pandas – Kaggle top 20%.</p><div class="mt-3"><span class="text-xs bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 px-2 py-1 rounded">#DataWrangling</span><span class="text-xs bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 px-2 py-1 rounded ml-2">#Kaggle</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Certifications -->
+    <section id="skills" class="mb-12">
+      <h2 class="text-2xl font-bold border-l-4 border-blue-600 pl-4 mb-6 text-gray-900 dark:text-white">Technical Skills & Certifications</h2>
+      <div class="flex flex-wrap gap-2 mb-6">
+        <span class="skill-tag bg-gray-100 dark:bg-gray-700 px-3 py-1 rounded-full text-sm text-gray-800 dark:text-gray-200">Python, Pandas, SQL</span>
+        <span class="skill-tag bg-gray-100 dark:bg-gray-700 px-3 py-1 rounded-full text-sm text-gray-800 dark:text-gray-200">Excel / Power Query / Power BI</span>
+        <span class="skill-tag bg-gray-100 dark:bg-gray-700 px-3 py-1 rounded-full text-sm text-gray-800 dark:text-gray-200">CVAT, Labelbox, SuperAnnotate</span>
+        <span class="skill-tag bg-gray-100 dark:bg-gray-700 px-3 py-1 rounded-full text-sm text-gray-800 dark:text-gray-200">Prompt Engineering</span>
+        <span class="skill-tag bg-gray-100 dark:bg-gray-700 px-3 py-1 rounded-full text-sm text-gray-800 dark:text-gray-200">MLflow, DVC, SHAP, LIME</span>
+        <span class="skill-tag bg-gray-100 dark:bg-gray-700 px-3 py-1 rounded-full text-sm text-gray-800 dark:text-gray-200">Jira, Confluence, Git/GitHub</span>
+      </div>
+      <div class="bg-white dark:bg-gray-800 p-5 rounded-xl border border-gray-100 dark:border-gray-700 transition-colors duration-300">
+        <h3 class="font-semibold text-blue-800 dark:text-blue-400"><i class="fas fa-certificate mr-2"></i>Certifications</h3>
+        <ul class="mt-2 grid md:grid-cols-2 gap-1 text-sm text-gray-700 dark:text-gray-300">
+          <li>• AI Ethics & Governance – SkillBoost Africa (2024)</li><li>• Prompt Engineering for LLMs – Vanderbilt/Coursera (2024)</li>
+          <li>• MLOps Fundamentals – DeepLearning.AI (2023)</li><li>• Data Wrangling in Python – DataCamp (2023)</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact & Additional -->
+    <section id="contact" class="bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 p-6 transition-colors duration-300">
+      <h2 class="text-2xl font-bold border-l-4 border-blue-600 pl-4 mb-4 text-gray-900 dark:text-white">Additional & Contact</h2>
+      <p class="text-gray-700 dark:text-gray-300"><i class="fas fa-language text-blue-600 dark:text-blue-400 mr-2"></i> Languages: English (Fluent), Ijaw (Native)</p>
+      <p class="text-gray-700 dark:text-gray-300 mt-2"><i class="fas fa-clock text-blue-600 dark:text-blue-400 mr-2"></i> Work Flexibility: Remote/Hybrid/On-site (Nigeria, EMEA, US time overlap available)</p>
+      <p class="text-gray-700 dark:text-gray-300 mt-2"><i class="fas fa-pen-fancy text-blue-600 dark:text-blue-400 mr-2"></i> Community: Volunteer reviewer for Fairlearn (AI fairness documentation)</p>
+      <div class="mt-6 pt-4 border-t border-gray-100 dark:border-gray-700 text-center text-sm text-gray-500 dark:text-gray-400">
+        <i class="fas fa-envelope"></i> anthonyekpeziba906@email.com | <i class="fab fa-linkedin"></i> linkedin.com/in/anthony-ekpeziba | References available on request
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-white dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700 text-center py-6 text-gray-500 dark:text-gray-400 text-sm mt-6 transition-colors duration-300">
+    © 2026 Anthony Tamarauseri Ekpeziba – Data Operations & Administrative Analyst
+  </footer>
+
+  <!-- JavaScript for Dark Mode + Filterable Gallery -->
+  <script>
+    // Dark Mode Toggle
+    const darkModeToggle = document.getElementById('darkModeToggle');
+    const darkModeIcon = document.getElementById('darkModeIcon');
+    
+    // Check for saved preference
+    if (localStorage.getItem('darkMode') === 'enabled') {
+      document.documentElement.classList.add('dark');
+      darkModeIcon.classList.remove('fa-moon');
+      darkModeIcon.classList.add('fa-sun');
+    }
+    
+    darkModeToggle.addEventListener('click', () => {
+      if (document.documentElement.classList.contains('dark')) {
+        document.documentElement.classList.remove('dark');
+        localStorage.setItem('darkMode', 'disabled');
+        darkModeIcon.classList.remove('fa-sun');
+        darkModeIcon.classList.add('fa-moon');
+      } else {
+        document.documentElement.classList.add('dark');
+        localStorage.setItem('darkMode', 'enabled');
+        darkModeIcon.classList.remove('fa-moon');
+        darkModeIcon.classList.add('fa-sun');
+      }
+    });
+    
+    // Filterable Projects Gallery
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+    
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        // Update active button styling
+        filterButtons.forEach(btn => btn.classList.remove('active', 'bg-blue-900', 'text-white', 'border-blue-900'));
+        filterButtons.forEach(btn => btn.classList.add('bg-gray-200', 'dark:bg-gray-700', 'text-gray-700', 'dark:text-gray-300', 'border-gray-300', 'dark:border-gray-600'));
+        button.classList.remove('bg-gray-200', 'dark:bg-gray-700', 'text-gray-700', 'dark:text-gray-300', 'border-gray-300', 'dark:border-gray-600');
+        button.classList.add('active', 'bg-blue-900', 'text-white', 'border-blue-900');
+        
+        const filterValue = button.getAttribute('data-filter');
+        
+        projectCards.forEach(card => {
+          if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+            card.classList.remove('hide');
+          } else {
+            card.classList.add('hide');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
